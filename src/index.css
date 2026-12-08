@@ -248,3 +248,9 @@ main{background:linear-gradient(180deg,#fff8ef 0%,#f7e5d2 18%,#f2d5bb 36%,#fff8e
 .family-section h3,.family-section h4{color:var(--wine);margin:0 0 12px;font-weight:700}.family-section h3{font-size:18px}.family-section h4{font-size:15px}
 .family-section .aheri{display:inline-block;background:var(--wine);color:#fff9ef;border-radius:40px;padding:8px 26px;font-weight:700;margin-top:14px}
 .calls{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:12px}.calls a{text-decoration:none;color:var(--wine);border-color:var(--wine)}
+.moments-section{background:linear-gradient(180deg,var(--cream),var(--soft))}
+.moment{max-width:420px;margin:0 auto 26px;padding:8px;background:#fff;border:1px solid var(--gold);border-radius:220px 220px 18px 18px;box-shadow:0 14px 34px rgba(74,21,49,.18)}
+.moment img{display:block;width:100%;height:auto;border-radius:212px 212px 12px 12px}.moment:last-child{margin-bottom:0}
+.qr-card{display:block;width:230px;margin:6px auto 18px;padding:14px 14px 12px;background:#fff;border:1px solid var(--gold);border-radius:20px;box-shadow:0 12px 30px rgba(74,21,49,.16);text-decoration:none}
+.qr-card img{display:block;width:100%;height:auto}.qr-card span{display:block;margin-top:8px;font-size:9.5px;font-weight:700;letter-spacing:.14em;color:var(--wine)}
+.location-card .venue-kn{font-size:14px;margin:0 0 20px}
